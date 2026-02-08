@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+    <header class="container">
+        <nav class="nav">
+            <ul>
+                <li>
+                    <a href="index.html#search">Поиск</a>
+                    <a href="login.html">Войти</a>
+                    <a href="profile.html">Личный кабинет</a>
+                    <a href="catalog.html">Каталог игр</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container">
+        <div class="add-game-wrapper">
+            <form action="#" enctype="multipart/form-data">
+                <input type="text" name="gameName" required>
+                <input type="text" name="gameGenre" required>
+                <input type="file" name="gamePreview" required>
+                <input type="text" name="gameDeveloper" required>
+                <textarea name="gameDescription" id=""></textarea>
+                <input type="number" name="gamePrice" step="0.01" required>
+                <input type="submit" value="Добавить">
+            </form>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-content container">
+            <div class="contact-info">
+                <p>Телефон (8-800-999-55-99)</p>
+                <p>e-mail: best@games.ru</p>
+            </div>
+            <a href="#">Клиентам</a>
+            <a href="#">Партнерам</a>
+            <a href="#">О нас</a>
+            <a href="#">Контакты</a>
+            <div class="site-nav">
+                <a href="index.html">Главная</a>
+                <a href="register.html">Регистрация</a>
+                <a href="login.html">Авторизация</a>
+                <a href="profile.html">Личный кабинет</a>
+                <a href="index.html/#search">Поиск</a>
+            </div>
+        </div>
+
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,324 @@
+:root {
+    --dark-theme-bg: #222222;
+    --light-theme-bg: #FFFFFF;
+    --dark-theme-accent-color: #8500b9;
+    --light-theme-accent-color: #3d0050;
+    --white: #ffffff;
+    --gray: #292929;
+    --black: #0f0f0f;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+
+    border: none;
+    text-decoration: none;
+    list-style-type: none;
+
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'interRegular';
+    src: url(fonts/Inter/static/Inter_18pt-Medium.ttf);
+}
+
+@font-face {
+    font-family: 'robotoRegular';
+    src: url(fonts/Roboto/static/Roboto-Medium.ttf);
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    background-color: var(--black);
+    color: rgb(0, 0, 0);
+    font-family: 'interRegular', 'robotoRegular', 'Courier New', Courier, monospace;
+}
+
+.container {
+    background-color: var(--dark-theme-bg);
+    width: 75%;
+    margin: auto;
+    padding: 50px;
+    border-left: 1px solid var(--dark-theme-accent-color);
+    border-right: 1px solid var(--dark-theme-accent-color);
+    box-shadow: 0px 5px 7px var(--dark-theme-accent-color);
+}
+
+.nav {
+    margin-top: 2rem;
+    font-family: 'robotoRegular', 'interRegular', 'Courier New', Courier, monospace;
+}
+
+.nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.nav a {
+    background-color: var(--dark-theme-accent-color);
+    padding: .5rem;
+    border-radius: .2rem;
+    color: var(--white);
+}
+
+/* index, index_light start */
+
+.game-slider {
+    display: flex;
+    margin-top: 5rem;
+    gap: 2rem;
+    justify-self: center;
+}
+
+.slider-arrow {
+    width: 1rem;
+}
+
+.slider-game-card {
+    display: flex;
+    flex-flow: column;
+    border: .1rem solid var(--light-theme-accent-color);
+    text-align: center;
+    gap: 1rem;
+    color: var(--white);
+}
+
+.slider-game-card a {
+    background-color: var(--light-theme-accent-color);
+    color: var(--white);
+}
+
+.slider-game-card .game-name {
+    font-size: 1.3rem;
+}
+
+.slider-game-card .game-price {
+    font-size: 1.2rem;
+}
+
+.genre-search {
+    margin-top: 5rem;
+    justify-items: center;
+}
+
+.genre-search h2 {
+    font-size: 1.3rem;
+    color: var(--white);
+}
+
+.genre-search input {
+    border: 1px solid var(--dark-theme-accent-color);
+    background-color: var(--black);
+    border-radius: .2rem;
+}
+
+.service-benefits {
+    margin-top: 5rem;
+    display: flex;
+}
+
+.service-benefits h2 {
+    font-size: 1.3rem;
+    color: var(--white);
+}
+
+.popular-games {
+    margin-top: 5rem;
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.popular-games .game-card {
+    display: flex;
+    flex-flow: column wrap;
+}
+
+.popular-games p {
+    color: var(--white);
+}
+
+.service-partners {
+    margin-top: 5rem;
+}
+
+
+
+/* catalog start */
+
+.games-catalog-wrapper {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.games-catalog-card {
+    background-color: var(--white);
+    display: flex;
+    flex-flow: row;
+    text-align: center;
+    color: var(--white);
+}
+
+.games-catalog-card a {
+    background-color: var(--dark-theme-accent-color);
+    color: var(--dark-theme-bg);
+}
+
+.game-rating img {
+    width: 1rem;
+    gap: 1rem;
+}
+
+
+
+/* login start */
+
+.form-wrapper {
+    display: flex;
+    flex-flow: column wrap;
+    padding: 5rem;
+    background-color: var(--gray);
+    width: 30%;
+    margin: auto;
+    border-radius: 2rem;
+    border: .1rem solid var(--dark-theme-accent-color);
+    justify-content: center;
+    margin-top: 5rem;
+}
+
+.form-wrapper h2 {
+    font-size: 2rem;
+    color: var(--white);
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.form-wrapper form {
+    display: flex;
+    flex-flow: column;
+    gap: 2rem;
+    text-align: center;
+    align-self: center;
+}
+
+.form-wrapper form input {
+    width: 15rem;
+    height: 2rem;
+    border-radius: .2rem;
+    border: .1rem solid var(--dark-theme-accent-color);
+    background-color: rgb(32, 32, 32);
+    color: var(--white);
+    align-self: center;
+}
+
+.form-wrapper form input::placeholder {
+    color: var(--white);
+}
+
+.form-submit-btn {
+    background-color: var(--dark-theme-accent-color);
+    color: var(--white);
+    box-shadow: .1rem .1rem 1rem var(--dark-theme-accent-color);
+}
+
+.form-wrapper a {
+    color: var(--white);
+    align-self: center;
+    margin-top: 2rem;
+    font-weight: bolder;
+}
+
+.form-wrapper form input[type="checkbox"] {
+    accent-color: var(--dark-theme-accent-color);
+}
+
+
+
+
+
+/* login end */
+
+/* profile start */
+
+.profile-wrapper {
+    background-color: var(--gray);
+    border: .1rem solid var(--dark-theme-accent-color);
+    border-radius: .3rem;
+    display: flex;
+    flex-flow: column wrap;
+    width: 60%;
+    margin: auto;
+}
+
+.profile-personal-info {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 1rem;
+    border: .1rem solid var(--dark-theme-accent-color);
+}
+
+.personal-info-fields {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 2rem;
+    padding: 3rem;
+}
+
+.personal-info-fields input {
+    width: 20rem;
+    height: 2rem;
+    border: .1rem solid var(--dark-theme-accent-color);
+    border-radius: .2rem;
+}
+
+/* profile end */
+
+/* register start */
+
+.form-wrapper label {
+    color: var(--white);
+}
+
+/* register end */
+
+/* footer start */
+
+footer {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 5rem;
+    background-color: var(--black);
+    color: var(--white);
+}
+
+footer a {
+    color: var(--white)
+}
+
+
+/* footer end */
+
+
+@media (max-width: 100px) {
+    body {
+        background-color: var(--light-theme-bg);
+        color: black;
+    }
+
+    a {
+        color: var(--black);
+    }
+
+    .nav a {
+        background-color: var(--light-theme-accent-color);
+    }
+}
+
+@media (max-width: 360px) {}
+
+@media (max-width: 768px) {}
