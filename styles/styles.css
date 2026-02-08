@@ -226,19 +226,49 @@ h2 {
 .games-catalog-wrapper {
     display: flex;
     flex-flow: row wrap;
+    gap: 20px;
+    justify-self: center;
 }
 
-.games-catalog-card {
-    background-color: var(--white);
+.catalog--games__filter {
+    margin: 30px;
     display: flex;
-    flex-flow: row;
-    text-align: center;
+    gap: 20px;
+}
+
+.catalog--games__filter select {
+    border: 1px solid var(--dark-theme-accent-color);
+    background-color: var(--black);
     color: var(--white);
 }
 
-.games-catalog-card a {
-    background-color: var(--dark-theme-accent-color);
-    color: var(--dark-theme-bg);
+.catalog--games__filter label {
+    color: var(--white);
+}
+
+.games-catalog-card {
+    display: block;
+    flex-flow: column wrap;
+    text-align: center;
+    color: var(--white);
+    gap: 20px;
+    border: 1px solid var(--dark-theme-accent-color);
+}
+
+.catalog-container:has(#catalogFilter option[value='rpg']:checked) .games-catalog-card:not([data-genre='rpg']) {
+    display: none;
+}
+
+.catalog-container:has(#catalogFilter option[value='shooter']:checked) .games-catalog-card:not([data-genre='shooter']) {
+    display: none;
+}
+
+.catalog-container:has(#catalogFilter option[value='moba']:checked) .games-catalog-card:not([data-genre='moba']) {
+    display: none;
+}
+
+.catalog-container:has(#catalogFilter option[value='sandbox']:checked) .games-catalog-card:not([data-genre='sandbox']) {
+    display: none;
 }
 
 .game-rating img {

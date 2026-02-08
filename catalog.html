@@ -24,71 +24,108 @@
     </header>
     <main class="container">
         <section class="games-catalog">
-            <div class="catalog-games-filter">
-                <select name="" id="">
-                    <option value=""></option>
-                </select>
-            </div>
-            <div class="games-catalog-wrapper">
-                <div class="games-catalog-card">
-                    <img src="styles/media/gamePreview.png" alt="Превью игры">
-                    <h2>Название игры</h2>
-                    <h3>Жанр</h3>
-                    <h4>Компания-разработчик</h4>
-                    <div class="game-rating">
-                        <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
-                        <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
-                        <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
-                        <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
-                        <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
-                    </div>
-                    <h5>Стоимость</h5>
-                    <a href="catalog.html">Подробнее</a>
+            <div class="catalog-container">
+                <div class="catalog--games__filter">
+                    <label for="catalogFilter">Фильтр по жанру</label>
+                    <select name="catalog-filter" id="catalogFilter">
+                        <option value="">Все</option>
+                        <option value="rpg" data-filter="">РПГ</option>
+                        <option value="shooter">Шутер</option>
+                        <option value="moba">МОБА</option>
+                        <option value="sandbox">Песочница</option>
+                    </select>
                 </div>
-                <div class="games-catalog-card">
-                    <img src="styles/media/gamePreview.png" alt="Превью игры">
-                    <h2>Название игры</h2>
-                    <h3>Жанр</h3>
-                    <h4>Компания-разработчик</h4>
-                    <div class="game-rating">
-                        <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
-                        <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
-                        <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
-                        <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
-                        <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                <div class="games-catalog-wrapper">
+                    <div class="games-catalog-card" data-genre="rpg">
+                        <img src="styles/media/gamePreview.png" alt="Превью игры">
+                        <h2>РПГ Игра</h2>
+                        <h3>Жанр</h3>
+                        <h4>Компания-разработчик</h4>
+                        <div class="game-rating">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                            <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                        </div>
+                        <h5>Стоимость</h5>
+                        <a href="catalog.html">Подробнее</a>
                     </div>
-                    <h5>Стоимость</h5>
-                    <a href="catalog.html">Подробнее</a>
-                </div>
-                <div class="games-catalog-card">
-                    <img src="styles/media/gamePreview.png" alt="Превью игры">
-                    <h2>Название игры</h2>
-                    <h3>Жанр</h3>
-                    <h4>Компания-разработчик</h4>
-                    <div class="game-rating">
-                        <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
-                        <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
-                        <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
-                        <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
-                        <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                    <div class="games-catalog-card" data-genre="shooter">
+                        <img src="styles/media/gamePreview.png" alt="Превью игры">
+                        <h2>Игра Шутер</h2>
+                        <h3>Жанр</h3>
+                        <h4>Компания-разработчик</h4>
+                        <div class="game-rating">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                            <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                        </div>
+                        <h5>Стоимость</h5>
+                        <a href="catalog.html">Подробнее</a>
                     </div>
-                    <h5>Стоимость</h5>
-                    <a href="catalog.html">Подробнее</a>
-                </div>
-                <div class="games-catalog-card">
-                    <img src="styles/media/gamePreview.png" alt="Превью игры">
-                    <h2>Название игры</h2>
-                    <h3>Жанр</h3>
-                    <h4>Компания-разработчик</h4>
-                    <div class="game-rating">
-                        <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
-                        <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
-                        <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
-                        <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
-                        <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                    <div class="games-catalog-card" data-genre="moba">
+                        <img src="styles/media/gamePreview.png" alt="Превью игры">
+                        <h2>Игра МОБА</h2>
+                        <h3>Жанр</h3>
+                        <h4>Компания-разработчик</h4>
+                        <div class="game-rating">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                            <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                        </div>
+                        <h5>Стоимость</h5>
+                        <a href="catalog.html">Подробнее</a>
                     </div>
-                    <h5>Стоимость</h5>
-                    <a href="catalog.html">Подробнее</a>
+                    <div class="games-catalog-card" data-genre="rpg">
+                        <img src="styles/media/gamePreview.png" alt="Превью игры">
+                        <h2>РПГ Игра</h2>
+                        <h3>Жанр</h3>
+                        <h4>Компания-разработчик</h4>
+                        <div class="game-rating">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                            <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                        </div>
+                        <h5>Стоимость</h5>
+                        <a href="catalog.html">Подробнее</a>
+                    </div>
+                    <div class="games-catalog-card" data-genre="sanbox">
+                        <img src="styles/media/gamePreview.png" alt="Превью игры">
+                        <h2>Игра Песочница</h2>
+                        <h3>Жанр</h3>
+                        <h4>Компания-разработчик</h4>
+                        <div class="game-rating">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                            <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                        </div>
+                        <h5>Стоимость</h5>
+                        <a href="catalog.html">Подробнее</a>
+                    </div>
+                    <div class="games-catalog-card" data-genre="sandbox">
+                        <img src="styles/media/gamePreview.png" alt="Превью игры">
+                        <h2>Игра Песочница</h2>
+                        <h3>Жанр</h3>
+                        <h4>Компания-разработчик</h4>
+                        <div class="game-rating">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/filledRatingStar.svg" alt="Звезда рейтинга">
+                            <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                            <img src="styles/media/icons/emptyRatingStar.svg" alt="Пустая звезда рейтинга">
+                        </div>
+                        <h5>Стоимость</h5>
+                        <a href="catalog.html">Подробнее</a>
+                    </div>
                 </div>
             </div>
         </section>
