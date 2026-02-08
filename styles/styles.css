@@ -444,29 +444,6 @@ footern-content {
     flex-flow: row wrap;
 }
 
-
-
-
-/* footer end */
-
-
-@media (z) {
-    body {
-        background-color: var(--light-theme-bg);
-        color: black;
-    }
-
-    a {
-        color: var(--black);
-    }
-
-    .nav a {
-        background-color: var(--light-theme-accent-color);
-    }
-}
-
-@media (max-width: 360px) {}
-
 @media (max-width: 768px) {
     .side--game__card {
         display: none;
