@@ -309,10 +309,6 @@ h2 {
     accent-color: var(--dark-theme-accent-color);
 }
 
-
-
-
-
 /* login end */
 
 /* profile start */
@@ -327,7 +323,13 @@ h2 {
     margin: auto;
 }
 
-.profile-personal-info {
+.profile-wrapper h2 {
+    color: var(--white);
+    margin: 10px 0px;
+    text-align: center;
+}
+
+.profile--personal-_info {
     display: flex;
     flex-flow: column wrap;
     gap: 1rem;
@@ -348,15 +350,44 @@ h2 {
     border-radius: .2rem;
 }
 
-/* profile end */
+.history--purchase__list {
+    display: flex;
+    flex-flow: column wrap;
+    margin: 10px 0px;
+}
+
+.history-purchase {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    border: 1px solid var(--dark-theme-accent-color);
+    padding: 10px;
+    margin: 10px 20px;
+    color: var(--white);
+}
+
+.profile-settings {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 20px;
+    align-content: center;
+    margin: 10px 0px;
+}
+
+.profile-settings a {
+    color: var(--white);
+    width: fit-content;
+}
+
+.profile-settings a:hover {
+    box-shadow: 2px 0px 2px var(--dark-theme-accent-color);
+}
 
 /* register start */
 
 .form-wrapper label {
     color: var(--white);
 }
-
-/* register end */
 
 /* footer start */
 

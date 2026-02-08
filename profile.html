@@ -11,9 +11,10 @@
 <body>
     <header class="container">
         <nav class="nav">
+            <button class="nav-burger_btn"><img src="styles/media/navBurger.svg" alt=""></button>
             <ul>
                 <li>
-                    <a href="#search">Поиск</a>
+                    <a href="index.html#search">Поиск</a>
                     <a href="login.html">Войти</a>
                     <a href="profile.html">Личный кабинет</a>
                     <a href="catalog.html">Каталог игр</a>
@@ -24,7 +25,8 @@
     <main class="container">
         <section aria-label="Содержимое">
             <div class="profile-wrapper">
-                <div class="profile-personal-info">
+                <!-- Персональная информация о пользовательском аккаунте -->
+                <div class="profile--personal__info">
                     <h2>Персональная информация</h2>
                     <div class="personal-info-fields">
                         <input type="email" value="admin@email.com" disabled>
@@ -34,16 +36,18 @@
                         <input type="text" value="+7 950 097 05 15" disabled>
                     </div>
                 </div>
+                <!-- Информация о совершенных покупках -->
                 <div class="profile-purchase-history">
                     <h2>История покупок</h2>
-                    <div class="history-purchase-list">
+                    <div class="history--purchase__list">
                         <div class="history-purchase">
                             <p>20.21.2025</p>
-                            <h2>Название игры</h2>
-                            <h3>1200р</h3>
+                            <p class="purchase--game__name">Название игры</p>
+                            <p class="purchase--game__price">1300р</p>
                         </div>
                     </div>
                 </div>
+                <!-- Настройки аккаунта и сайта -->
                 <div class="profile-settings">
                     <h2>Настройки</h2>
                     <a href="#" class="change-password-btn">Сменить пароль</a>
