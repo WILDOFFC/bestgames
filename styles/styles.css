@@ -41,7 +41,7 @@ body {
 
 .container {
     background-color: var(--dark-theme-bg);
-    width: 75%;
+    width: 90%;
     margin: auto;
     padding: 50px;
     border-left: 1px solid var(--dark-theme-accent-color);
@@ -67,7 +67,21 @@ body {
     color: var(--white);
 }
 
+.nav-burger_btn {
+    visibility: hidden;
+}
+
+.nav-burger_btn img {
+    width: 3rem;
+    background-color: var(--dark-theme-bg);
+}
+
 /* index, index_light start */
+
+
+h2 {
+    font-size: 1.3rem;
+}
 
 .game-slider {
     display: flex;
@@ -78,6 +92,7 @@ body {
 
 .slider-arrow {
     width: 1rem;
+    position: relative;
 }
 
 .slider-game-card {
@@ -103,8 +118,10 @@ body {
 }
 
 .genre-search {
-    margin-top: 5rem;
-    justify-items: center;
+    margin: 100px 0px;
+    justify-self: center;
+    justify-content: center;
+    text-align: center;
 }
 
 .genre-search h2 {
@@ -116,38 +133,93 @@ body {
     border: 1px solid var(--dark-theme-accent-color);
     background-color: var(--black);
     border-radius: .2rem;
+    width: 15rem;
+    height: 2rem;
+    color: var(--white);
+    padding: 10px;
+    margin-top: 50px;
 }
 
-.service-benefits {
-    margin-top: 5rem;
+.genre-search input::placeholder {
+    color: var(--white);
+}
+
+.service--benefits__list {
     display: flex;
+    flex-flow: row wrap;
+    display: flex;
+    gap: 40px;
+    text-align: center;
+    justify-content: center;
 }
 
 .service-benefits h2 {
     font-size: 1.3rem;
     color: var(--white);
+    margin: 50px;
+    justify-self: center;
+}
+
+.service-benefits p {
+    color: var(--white);
+    margin-top: 20px;
+    font-weight: bolder;
+}
+
+.benefit-card img {
+    width: 15rem;
+    max-width: 300px;
 }
 
 .popular-games {
+    margin-top: 50px;
+    color: var(--white);
+    text-align: center;
+}
+
+.popular--games__catalog {
     margin-top: 5rem;
     display: flex;
     flex-flow: row wrap;
+    gap: 50px;
 }
 
 .popular-games .game-card {
     display: flex;
     flex-flow: column wrap;
+    border: 1px solid var(--dark-theme-accent-color);
+    text-align: center;
 }
 
 .popular-games p {
     color: var(--white);
+    margin-top: 10px;
+}
+
+.game--card__more__btn {
+    background-color: var(--dark-theme-accent-color);
+    color: var(--white);
+    margin-top: 20px;
 }
 
 .service-partners {
     margin-top: 5rem;
+    text-align: center;
+    color: var(--white);
 }
 
+.service--partners__list {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 40px;
+    justify-self: center;
+    margin-top: 40px;
+}
 
+.service--partners__list .partner-card img {
+    width: 15rem;
+    max-width: 500px;
+}
 
 /* catalog start */
 
@@ -289,22 +361,35 @@ body {
 /* footer start */
 
 footer {
-    display: flex;
-    flex-flow: row wrap;
     gap: 5rem;
     background-color: var(--black);
     color: var(--white);
 }
 
 footer a {
-    color: var(--white)
+    color: var(--white);
+    transition: 0.3s;
+    border-radius: 5px;
 }
+
+footer a:hover {
+    box-shadow: 0px 0px 5px var(--dark-theme-accent-color);
+    transition: 0.3s;
+}
+
+footern-content {
+    margin: 10px;
+    display: flex;
+    flex-flow: row wrap;
+}
+
+
 
 
 /* footer end */
 
 
-@media (max-width: 100px) {
+@media (z) {
     body {
         background-color: var(--light-theme-bg);
         color: black;
@@ -321,4 +406,16 @@ footer a {
 
 @media (max-width: 360px) {}
 
-@media (max-width: 768px) {}
+@media (max-width: 768px) {
+    .side--game__card {
+        display: none;
+    }
+
+    .nav-burger_btn {
+        visibility: visible;
+    }
+
+    .nav {
+        visibility: hidden;
+    }
+}
