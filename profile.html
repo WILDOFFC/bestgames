@@ -1,81 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="styles/styles.css">
-</head>
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
 
-<body>
-    <header class="container">
-        <nav class="nav">
-            <button class="nav-burger_btn"><img src="styles/media/navBurger.svg" alt=""></button>
-            <ul>
-                <li>
-                    <a href="index.html#search">Поиск</a>
-                    <a href="login.html">Войти</a>
-                    <a href="profile.html">Личный кабинет</a>
-                    <a href="catalog.html">Каталог игр</a>
-                </li>
-            </ul>
-        </nav>
+  <body>
+    <header>
+      <nav class="nav">
+        <button class="nav-burger_btn">
+          <img src="styles/media/navBurger.svg" alt="" />
+        </button>
+        <ul>
+          <li>
+            <a class="btn btn-primary" href="index.html#search">Поиск</a>
+          </li>
+          <li>
+            <a class="btn btn-primary" href="login.html">Войти</a>
+          </li>
+          <li>
+            <a class="btn btn-primary" href="profile.html">Личный кабинет</a>
+          </li>
+          <li>
+            <a class="btn btn-primary" href="catalog.html">Каталог игр</a>
+          </li>
+        </ul>
+        <select name="themeSelector" id="themeSelector" class="theme-selector">
+          <option value="light">Светлая тема</option>
+          <option value="dark">Темная тема</option>
+          <option value="black">Черно-белая тема</option>
+          <option value="white">Бело-черная тема</option>
+        </select>
+      </nav>
     </header>
     <main class="container">
-        <section aria-label="Содержимое">
-            <div class="profile-wrapper">
-                <!-- Персональная информация о пользовательском аккаунте -->
-                <div class="profile--personal__info">
-                    <h2>Персональная информация</h2>
-                    <div class="personal-info-fields">
-                        <input type="email" value="admin@email.com" disabled>
-                        <input type="text" value="Иванов" disabled>
-                        <input type="text" value="Иван" disabled>
-                        <input type="date" value="1977-12-11" disabled>
-                        <input type="text" value="+7 950 097 05 15" disabled>
-                    </div>
-                </div>
-                <!-- Информация о совершенных покупках -->
-                <div class="profile-purchase-history">
-                    <h2>История покупок</h2>
-                    <div class="history--purchase__list">
-                        <div class="history-purchase">
-                            <p>20.21.2025</p>
-                            <p class="purchase--game__name">Название игры</p>
-                            <p class="purchase--game__price">1300р</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Настройки аккаунта и сайта -->
-                <div class="profile-settings">
-                    <h2>Настройки</h2>
-                    <a href="#" class="change-password-btn">Сменить пароль</a>
-                    <a href="#" class="theme-change-btn">Смена темы сайта</a>
-                </div>
+      <section aria-label="Содержимое">
+        <div class="profile-wrapper">
+          <!-- Персональная информация о пользовательском аккаунте -->
+          <div class="profile--personal__info">
+            <h2>Персональная информация</h2>
+            <div class="personal-info-fields">
+              <input type="email" value="admin@email.com" disabled />
+              <input type="text" value="Иванов" disabled />
+              <input type="text" value="Иван" disabled />
+              <input type="date" value="1977-12-11" disabled />
+              <input type="text" value="+7 950 097 05 15" disabled />
             </div>
-        </section>
+          </div>
+          <!-- Информация о совершенных покупках -->
+          <div class="profile-purchase-history">
+            <h2>История покупок</h2>
+            <div class="history--purchase__list">
+              <div class="history-purchase">
+                <p>20.21.2025</p>
+                <p class="purchase--game__name">Название игры</p>
+                <p class="purchase--game__price">1300р</p>
+              </div>
+            </div>
+          </div>
+          <!-- Настройки аккаунта и сайта -->
+          <div class="profile-settings">
+            <h2>Настройки</h2>
+            <a href="#" class="change-password-btn">Сменить пароль</a>
+            <a href="#" class="theme-change-btn">Смена темы сайта</a>
+          </div>
+        </div>
+      </section>
     </main>
     <footer>
-        <div class="footer-content container">
-            <div class="contact-info">
-                <p>Телефон (8-800-999-55-99)</p>
-                <p>e-mail: best@games.ru</p>
-            </div>
-            <a href="#">Клиентам</a>
-            <a href="#">Партнерам</a>
-            <a href="#">О нас</a>
-            <a href="#">Контакты</a>
-            <div class="site-nav">
-                <a href="index.html">Главная</a>
-                <a href="register.html">Регистрация</a>
-                <a href="login.html">Авторизация</a>
-                <a href="profile.html">Личный кабинет</a>
-                <a href="index.html/#search">Поиск</a>
-            </div>
+      <div class="footer-content container">
+        <div class="contact-info">
+          <p>Телефон (8-800-999-55-99)</p>
+          <p>e-mail: best@games.ru</p>
         </div>
-
+        <a href="#">Клиентам</a>
+        <a href="#">Партнерам</a>
+        <a href="#">О нас</a>
+        <a href="#">Контакты</a>
+        <div class="site-nav">
+          <a href="index.html">Главная</a>
+          <a href="register.html">Регистрация</a>
+          <a href="login.html">Авторизация</a>
+          <a href="profile.html">Личный кабинет</a>
+          <a href="index.html/#search">Поиск</a>
+        </div>
+      </div>
     </footer>
-</body>
-
+    <script src="script.js">
+            (function() {
+        const key = 'site-theme';
+        const saved = localStorage.getItem(key);
+        document.documentElement.setAttribute('data-theme', saved);
+      })();
+    </script>
+  </body>
 </html>

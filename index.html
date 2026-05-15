@@ -1,204 +1,370 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <title>BestGames - магазин игр</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="color-scheme" content="light">
-    <title>Document</title>
-    <link rel="stylesheet" href="styles/styles.css">
-</head>
-
-<body>
-    <header class="container">
+  <body>
+    <div class="container">
+      <header>
         <nav class="nav">
-            <button class="nav-burger_btn"><img src="styles/media/navBurger.svg" alt=""></button>
-            <ul>
-                <li>
-                    <a href="index.html#search">Поиск</a>
-                    <a href="login.html">Войти</a>
-                    <a href="profile.html">Личный кабинет</a>
-                    <a href="catalog.html">Каталог игр</a>
-                </li>
-            </ul>
+          <button class="nav-burger_btn">
+            <img src="styles/media/navBurger.svg" alt="" />
+          </button>
+          <ul>
+            <li>
+              <a class="btn btn-primary" href="index.html#search">Поиск</a>
+            </li>
+            <li>
+              <a class="btn btn-primary" href="login.html">Войти</a>
+            </li>
+            <li>
+              <a class="btn btn-primary" href="profile.html">Личный кабинет</a>
+            </li>
+            <li>
+              <a class="btn btn-primary" href="catalog.html">Каталог игр</a>
+            </li>
+          </ul>
+          <select
+            name="themeSelector"
+            id="themeSelector"
+            class="theme-selector"
+          >
+            <option value="light">Светлая тема</option>
+            <option value="dark">Темная тема</option>
+            <option value="black">Черно-белая тема</option>
+            <option value="white">Бело-черная тема</option>
+          </select>
         </nav>
-    </header>
-    <main class="container">
+      </header>
+      <main>
+        <!-- Слайдер -->
         <section class="game-slider">
-            <img src="styles/media/icons/leftArrow.svg" alt="Стрелка слайдера влево" class="slider-arrow">
-            <div class="slider-game-card side--game__card">
-                <img src="styles/media/gamePreview.png" alt="Превью игры">
-                <p class="game-name">Название игры</p>
-                <p class="game-price">1300р</p>
-                <a href="#">Подробнее</a>
+          <img
+            src="styles/media/icons/leftArrow.svg"
+            alt="Стрелка слайдера влево"
+            class="slider-arrow"
+          />
+          <div class="slider-game-card side--game__card">
+            <img src="media/subnautica2Preview.png" alt="Превью игры" />
+            <div class="slider-game-card__content">
+              <p class="game-name">Subnautica 2</p>
+              <div class="film-cart__genres">
+                <div class="film-cart__genre-badge">Ужасы</div>
+              </div>
+              <p class="game-actors">Иванов, Петров, Кто-то еще</p>
+              <p class="game-price">Стоимость: 1300 р</p>
+              <a class="btn btn-primary" href="#">Подробнее</a>
             </div>
-            <div class="slider-game-card">
-                <img src="styles/media/gamePreview.png" alt="Превью игры">
-                <p class="game-name">Название игры</p>
-                <p class="game-price">1300р</p>
-                <a href="#">Подробнее</a>
+          </div>
+          <div class="slider-game-card side--game__card">
+            <img src="media/residentevilVillagePreview.png" alt="Превью игры" />
+            <div class="slider-game-card__content">
+              <p class="game-name">Resident Evil Village</p>
+              <div class="film-cart__genres">
+                <div class="film-cart__genre-badge">Ужасы</div>
+              </div>
+              <p class="game-actors">Иванов, Петров, Кто-то еще</p>
+              <p class="game-price">Стоимость: 1300 р</p>
+              <a class="btn btn-primary" href="#">Подробнее</a>
             </div>
-            <div class="slider-game-card side--game__card">
-                <img src="styles/media/gamePreview.png" alt="Превью игры">
-                <p class="game-name">Название игры</p>
-                <p class="game-price">1300р</p>
-                <a href="#">Подробнее</a>
+          </div>
+          <div class="slider-game-card side--game__card">
+            <img src="media/theWitcherWildHuntPreview.jpg" alt="Превью игры" />
+            <div class="slider-game-card__content">
+              <p class="game-name">The Witcher Wild Hunt</p>
+              <div class="film-cart__genres">
+                <div class="film-cart__genre-badge">Ужасы</div>
+              </div>
+              <p class="game-actors">Иванов, Петров, Кто-то еще</p>
+              <p class="game-price">Стоимость: 1300 р</p>
+              <a class="btn btn-primary" href="#">Подробнее</a>
             </div>
-            <img src="styles/media/icons/rightArrow.svg" alt="Стрелка слайдера вправо" class="slider-arrow">
+          </div>
+          <img
+            src="styles/media/icons/rightArrow.svg"
+            alt="Стрелка слайдера вправо"
+            class="slider-arrow"
+          />
         </section>
+
+        <!-- Секция поиска -->
+
         <section class="genre-search" id="search">
-            <h2>Поиск по жанрам</h2>
-            <input type="search" class="genre-search-input" placeholder="Введите жанр игры">
+          <h2 class="genre-search__title">Поиск по жанрам</h2>
+          <p class="genre-search__description">
+            Введите название фильма или жанра фильма
+          </p>
+          <input
+            type="search"
+            class="genre-search__input"
+            placeholder="Жанры..."
+            list="genre-list"
+          />
+
+          <datalist id="genre-list">
+            <option value="Ужасы" />
+            <option value="Комедия" />
+            <option value="Драма" />
+          </datalist>
         </section>
+
+        <!-- Преимущества маркетплейса -->
         <section class="service-benefits">
-            <h2>Преимущества маркетплейса</h2>
-            <div class="service--benefits__list">
-                <div class="benefit-card">
-                    <img src="styles/media/checkmark.png" alt="Привлекательные цены">
-                    <p>Привлекательные цены</p>
-                </div>
-                <div class="benefit-card">
-                    <img src="styles/media/checkmark.png" alt="Ежемесячные акции">
-                    <p>Ежемесячные акции</p>
-                </div>
-                <div class="benefit-card">
-                    <img src="styles/media/checkmark.png" alt="Круглосуточная поддержка">
-                    <p>Круглосуточная поддержка</p>
-                </div>
-                <div class="benefit-card">
-                    <img src="styles/media/checkmark.png" alt="Быстрая покупка">
-                    <p>Быстрая покупка</p>
-                </div>
+          <h2>Преимущества маркетплейса</h2>
+          <div class="service--benefits__list">
+            <div class="benefit-card">
+              <img
+                src="styles/media/checkmark.png"
+                alt="Привлекательные цены"
+              />
+              <p>Привлекательные цены</p>
             </div>
+            <div class="benefit-card">
+              <img src="styles/media/checkmark.png" alt="Ежемесячные акции" />
+              <p>Ежемесячные акции</p>
+            </div>
+            <div class="benefit-card">
+              <img
+                src="styles/media/checkmark.png"
+                alt="Круглосуточная поддержка"
+              />
+              <p>Круглосуточная поддержка</p>
+            </div>
+            <div class="benefit-card">
+              <img src="styles/media/checkmark.png" alt="Быстрая покупка" />
+              <p>Быстрая покупка</p>
+            </div>
+          </div>
         </section>
         <section class="popular-games">
-            <h2>Каталог игр</h2>
-            <div class="popular--games__catalog">
-                <div class="game-card">
-                    <a href="catalog.html">
-                        <img src="styles/media/gamePreview.png" alt="Превью игры">
-                        <p class="game-name">Название игры</p>
-                        <p class="game-genre">Жанр игры</p>
-                        <p class="game-developer">Компания-разработчик</p>
-                        <div class="game-rating">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/emptyRatingStar.svg" alt="emptyRatingStar">
-                        </div>
-                        <p class="game-price">1330р</p>
-                        <a href="catalog.html" class="game--card__more__btn">Подробнее</a>
-                    </a>
+          <h2>Каталог игр</h2>
+          <div class="popular--games__catalog">
+            <div class="game-card">
+              <a href="catalog.html">
+                <img
+                  src="media/residentevilVillagePreview.png"
+                  alt="Превью игры"
+                  class="game-card__preview"
+                />
+                <p class="game-name">Resident Evil Village</p>
+                <p class="game-genre">Хоррор</p>
+                <p class="game-developer">Capcom</p>
+                <div class="game-rating">
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/emptyRatingStar.svg"
+                    alt="emptyRatingStar"
+                  />
                 </div>
-                <div class="game-card">
-                    <a href="catalog.html">
-                        <img src="styles/media/gamePreview.png" alt="Превью игры">
-                        <p class="game-name">Название игры</p>
-                        <p class="game-genre">Жанр игры</p>
-                        <p class="game-developer">Компания-разработчик</p>
-                        <div class="game-rating">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/emptyRatingStar.svg" alt="emptyRatingStar">
-                        </div>
-                        <p class="game-price">1330р</p>
-                        <a href="catalog.html" class="game--card__more__btn">Подробнее</a>
-                    </a>
-                </div>
-                <div class="game-card">
-                    <a href="catalog.html">
-                        <img src="styles/media/gamePreview.png" alt="Превью игры">
-                        <p class="game-name">Название игры</p>
-                        <p class="game-genre">Жанр игры</p>
-                        <p class="game-developer">Компания-разработчик</p>
-                        <div class="game-rating">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/emptyRatingStar.svg" alt="emptyRatingStar">
-                        </div>
-                        <p class="game-price">1330р</p>
-                        <a href="catalog.html" class="game--card__more__btn">Подробнее</a>
-                    </a>
-                </div>
-                <div class="game-card">
-                    <a href="catalog.html">
-                        <img src="styles/media/gamePreview.png" alt="Превью игры">
-                        <p class="game-name">Название игры</p>
-                        <p class="game-genre">Жанр игры</p>
-                        <p class="game-developer">Компания-разработчик</p>
-                        <div class="game-rating">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/emptyRatingStar.svg" alt="emptyRatingStar">
-                        </div>
-                        <p class="game-price">1330р</p>
-                        <a href="catalog.html" class="game--card__more__btn">Подробнее</a>
-                    </a>
-                </div>
-                <div class="game-card">
-                    <a href="catalog.html">
-                        <img src="styles/media/gamePreview.png" alt="Превью игры">
-                        <p class="game-name">Название игры</p>
-                        <p class="game-genre">Жанр игры</p>
-                        <p class="game-developer">Компания-разработчик</p>
-                        <div class="game-rating">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/filledRatingStar.svg" alt="filledRatingStar">
-                            <img src="styles/media/icons/emptyRatingStar.svg" alt="emptyRatingStar">
-                        </div>
-                        <p class="game-price">1330р</p>
-                        <a href="catalog.html" class="game--card__more__btn">Подробнее</a>
-                    </a>
-                </div>
+                <p class="game-price">1330р</p>
+                <a href="catalog.html" class="game--card__more__btn"
+                  >Подробнее</a
+                >
+              </a>
             </div>
+            <div class="game-card">
+              <a href="catalog.html">
+                <img src="styles/media/gamePreview.png" alt="Превью игры" />
+                <p class="game-name">Название игры</p>
+                <p class="game-genre">Жанр игры</p>
+                <p class="game-developer">Компания-разработчик</p>
+                <div class="game-rating">
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/emptyRatingStar.svg"
+                    alt="emptyRatingStar"
+                  />
+                </div>
+                <p class="game-price">1330р</p>
+                <a href="catalog.html" class="game--card__more__btn"
+                  >Подробнее</a
+                >
+              </a>
+            </div>
+            <div class="game-card">
+              <a href="catalog.html">
+                <img src="styles/media/gamePreview.png" alt="Превью игры" />
+                <p class="game-name">Название игры</p>
+                <p class="game-genre">Жанр игры</p>
+                <p class="game-developer">Компания-разработчик</p>
+                <div class="game-rating">
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/emptyRatingStar.svg"
+                    alt="emptyRatingStar"
+                  />
+                </div>
+                <p class="game-price">1330р</p>
+                <a href="catalog.html" class="game--card__more__btn"
+                  >Подробнее</a
+                >
+              </a>
+            </div>
+            <div class="game-card">
+              <a href="catalog.html">
+                <img src="styles/media/gamePreview.png" alt="Превью игры" />
+                <p class="game-name">Название игры</p>
+                <p class="game-genre">Жанр игры</p>
+                <p class="game-developer">Компания-разработчик</p>
+                <div class="game-rating">
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/emptyRatingStar.svg"
+                    alt="emptyRatingStar"
+                  />
+                </div>
+                <p class="game-price">1330р</p>
+                <a href="catalog.html" class="game--card__more__btn"
+                  >Подробнее</a
+                >
+              </a>
+            </div>
+            <div class="game-card">
+              <a href="catalog.html">
+                <img src="styles/media/gamePreview.png" alt="Превью игры" />
+                <p class="game-name">Название игры</p>
+                <p class="game-genre">Жанр игры</p>
+                <p class="game-developer">Компания-разработчик</p>
+                <div class="game-rating">
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/filledRatingStar.svg"
+                    alt="filledRatingStar"
+                  />
+                  <img
+                    src="styles/media/icons/emptyRatingStar.svg"
+                    alt="emptyRatingStar"
+                  />
+                </div>
+                <p class="game-price">1330р</p>
+                <a href="catalog.html" class="game--card__more__btn"
+                  >Подробнее</a
+                >
+              </a>
+            </div>
+          </div>
         </section>
         <section class="service-partners">
-            <h2>Наши партнеры</h2>
-            <div class="service--partners__list">
-                <div class="partner-card">
-                    <img src="styles/media/partnerLogo.png" alt="Логотип партнера">
-                </div>
-                <div class="partner-card">
-                    <img src="styles/media/partnerLogo.png" alt="Логотип партнера">
-                </div>
-                <div class="partner-card">
-                    <img src="styles/media/partnerLogo.png" alt="Логотип партнера">
-                </div>
+          <h2>Наши партнеры</h2>
+          <div class="service--partners__list">
+            <div class="partner-card">
+              <img src="styles/media/partnerLogo.png" alt="Логотип партнера" />
             </div>
+            <div class="partner-card">
+              <img src="styles/media/partnerLogo.png" alt="Логотип партнера" />
+            </div>
+            <div class="partner-card">
+              <img src="styles/media/partnerLogo.png" alt="Логотип партнера" />
+            </div>
+          </div>
         </section>
-    </main>
-    <footer>
-        <div class="footer-content container">
-            <div class="contact-info">
-                <p>Телефон (8-800-999-55-99)</p>
-                <p>e-mail: best@games.ru</p>
-            </div>
-            <div class="info-about">
-                <a href="#">Клиентам</a>
-                <a href="#">Партнерам</a>
-                <a href="#">О нас</a>
-                <a href="#">Контакты</a>
-            </div>
+      </main>
+      <footer>
+        <div class="footer-content">
+          <div class="info-about">
+            <a href="#">Клиентам</a>
+            <a href="#">Партнерам</a>
+            <a href="#">О нас</a>
+            <a href="#">Контакты</a>
+          </div>
 
-            <div class="site-nav">
-                <a href="index.html">Главная</a>
-                <a href="register.html">Регистрация</a>
-                <a href="login.html">Авторизация</a>
-                <a href="profile.html">Личный кабинет</a>
-                <a href="index.html/#search">Поиск</a>
-            </div>
+          <div class="contact-info">
+            <p>Телефон (8-800-999-55-99)</p>
+            <p>e-mail: best@games.ru</p>
+          </div>
+
+          <div class="site-nav">
+            <a href="index.html">Главная</a>
+            <a href="register.html">Регистрация</a>
+            <a href="login.html">Авторизация</a>
+            <a href="profile.html">Личный кабинет</a>
+            <a href="index.html/#search">Поиск</a>
+          </div>
         </div>
-
-    </footer>
-</body>
-
+      </footer>
+    </div>
+    <script src="script.js">
+            (function() {
+        const key = 'site-theme';
+        const saved = localStorage.getItem(key);
+        document.documentElement.setAttribute('data-theme', saved);
+      })();
+    </script>
+  </body>
 </html>

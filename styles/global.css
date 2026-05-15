@@ -1,0 +1,146 @@
+@font-face {
+  font-family: "inter";
+  src: url(../media/fonts/Inter/Inter-Variable.ttf);
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "roboto";
+  src: url(../media/fonts/Roboto/Roboto-Variable.ttf);
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+:root {
+  --bg: #f8f9fa;
+  --text: #212529;
+  --text-muted: #6c757d;
+  --surface: #ffffff;
+  --border: #dee2e6;
+  --accent: #0d6efd;
+  --accent-hover: #0b5ed7;
+  --accent-text: #ffffff;
+  --shadow: rgba(13, 110, 253, 0.15);
+}
+
+[data-theme="dark"] {
+  --bg: #121212;
+  --text: #e0e0e0;
+  --text-muted: #a0a0a0;
+  --surface: #1e1e1e;
+  --border: #333333;
+  --accent: #3d8bfd;
+  --accent-hover: #2563eb;
+  --accent-text: #ffffff;
+  --shadow: rgba(61, 139, 253, 0.2);
+}
+
+[data-theme="white"] {
+  --bg: #ffffff;
+  --text: #000000;
+  --text-muted: #555555;
+  --surface: #ffffff;
+  --border: #cccccc;
+  --accent: #000000;
+  --accent-hover: #ffffff;
+  --accent-text: #000000;
+  --shadow: rgba(0, 0, 0, 0.15);
+}
+
+[data-theme="black"] {
+  --bg: #000000;
+  --text: #ffffff;
+  --text-muted: #aaaaaa;
+  --surface: #111111;
+  --border: #444444;
+  --accent: #ffffff;
+  --accent-hover: #ffffff;
+  --accent-text: #000000;
+  --shadow: rgba(0, 0, 0, 0.25);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  border: none;
+  text-decoration: none;
+  list-style-type: none;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "inter", "roboto", "Courier New", Courier, monospace;
+  font-size: 1rem;
+  min-height: 100vh;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+a {
+  color: var(--accent);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+a:hover {
+  color: var(--accent-hover);
+}
+
+h2 {
+  font-size: 1.3rem;
+  color: var(--text);
+  margin: 30px 0;
+  text-align: center;
+}
+
+input:focus,
+input:active {
+  outline: none;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease,
+    box-shadow 0.2s ease;
+}
+
+.btn-primary {
+  background-color: var(--bg);
+  color: var(--accent);
+  border: 1px solid transparent;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-hover);
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+.container {
+  background-color: var(--surface);
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 2rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 12px var(--shadow);
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
