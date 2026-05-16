@@ -1,67 +1,36 @@
 @import url(global.css);
 
-:root {
-  --accent: #0d6efd;
-  --accent-hover: #0b5ed7;
-  --accent-text: #ffffff;
-  --text-muted: #555555;
-  --placeholder: #6c757d;
-  --input-bg: var(--surface);
-  --input-text: var(--text);
-}
-
-[data-theme="dark"] {
-  --accent: #3d8bfd;
-  --accent-hover: #2563eb;
-  --accent-text: #ffffff;
-  --text-muted: #a0a0a0;
-  --placeholder: #999999;
-  --input-bg: var(--surface);
-  --input-text: var(--text);
-}
-
-[data-theme="white"] {
-  --bg: #ffffff;
-  --text: #000000;
-  --text-muted: #333333;
-  --surface: #ffffff;
-  --border: #000000;
-  --accent: #000000;
-  --accent-hover: #333333;
-  --accent-text: #ffffff;
-  --shadow: rgba(0, 0, 0, 0.5);
-  --placeholder: #444444;
-  --input-bg: #ffffff;
-  --input-text: #000000;
-}
-
-[data-theme="black"] {
-  --bg: #000000;
-  --text: #ffffff;
-  --text-muted: #cccccc;
-  --surface: #0a0a0a;
-  --border: #ffffff;
-  --accent: #ffffff;
-  --accent-hover: #cccccc;
-  --accent-text: #000000;
-  --shadow: rgba(255, 255, 255, 0.4);
-  --placeholder: #b3b3b3;
-  --input-bg: #0a0a0a;
-  --input-text: #ffffff;
-}
-
 .nav {
   font-family: "roboto", "inter", "Courier New", Courier, monospace;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+
+  padding: 50px;
+}
+
+.logo .logo-link {
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+}
+
+.logo .logo-link svg {
+  width: auto;
+  height: 48px;
+  display: block;
 }
 
 .nav ul {
   display: flex;
   justify-content: center;
   gap: 1rem;
+  flex: 1;
+  justify-self: center;
 }
 
 .nav a {
-  background-color: var(--accent);
   padding: 0.5rem;
   border-radius: 0.2rem;
   color: var(--text);
@@ -77,7 +46,12 @@
 }
 
 .theme-selector {
+  background-color: var(--bg);
+  color: var(--text);
+  padding: 5px;
   transition: 0.3s ease;
+
+  border: 1px solid var(--accent);
 }
 
 /* index, index_light start */
@@ -88,14 +62,31 @@ h2 {
 
 .game-slider {
   display: flex;
+  align-items: center;
   margin-top: 5rem;
   gap: 2rem;
   justify-self: center;
+  padding: 0 2rem;
 }
 
 .slider-arrow {
-  width: 1rem;
-  position: relative;
+  width: 2rem;
+  height: 2rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.slider-arrow:hover {
+  transform: scale(1.2);
+}
+
+.slider-container {
+  display: flex;
+  gap: 2rem;
+  overflow: hidden;
+  flex: 1;
+  transition: all 0.3s ease;
 }
 
 /*---*/
@@ -104,7 +95,8 @@ h2 {
   display: flex;
   flex-flow: column;
   align-items: flex-start;
-  width: 30%;
+  width: 300px;
+  min-width: 300px;
   overflow: hidden;
   border: 2px solid var(--accent);
   border-radius: 5px;
@@ -199,7 +191,7 @@ h2 {
   display: flex;
   flex-flow: row wrap;
   justify-content: center;
-  gap: 1rem;
+  gap: 5rem;
 }
 
 .service-benefits p {
@@ -209,7 +201,7 @@ h2 {
 }
 
 .benefit-card img {
-  width: 15rem;
+  width: 10rem;
   max-width: 300px;
 }
 
@@ -258,17 +250,31 @@ h2 {
 }
 
 .service--partners__list .partner-card img {
-  width: 15rem;
+  width: 10rem;
   max-width: 500px;
+
+  border: 1px solid var(--accent);
+  padding: 20px;
+  border-radius: 15px;
 }
 
 /* catalog start */
 
 .games-catalog-wrapper {
-  display: flex;
-  flex-flow: row wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 20px;
   justify-self: center;
+  width: 100%;
+}
+
+.games-catalog-card__preview {
+  width: 100%;
+}
+
+.game-price {
+  align-self: center;
+  font-size: 20px;
 }
 
 .catalog--games__filter {
@@ -288,7 +294,7 @@ h2 {
 }
 
 .games-catalog-card {
-  display: block;
+  display: flex;
   flex-flow: column wrap;
   text-align: center;
   color: var(--text);

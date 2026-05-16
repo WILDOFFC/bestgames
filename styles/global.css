@@ -118,12 +118,13 @@ input:active {
 
 .btn-primary {
   background-color: var(--bg);
-  color: var(--accent);
+  color: var(--accent) !important;
   border: 1px solid transparent;
 }
 
 .btn-primary:hover {
-  background-color: var(--accent-hover);
+  background-color: var(--text);
+  color: var(--bg) !important;
 }
 
 .btn-primary:active {
